@@ -128,11 +128,8 @@ export default function ResourcesPage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-400">
-                      Option 1
-                    </span>
                     <span className="text-[8.5px] sm:text-[9px] font-semibold px-1.5 py-0.2 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30">
-                      2 Brochures
+                      2 Brochures Available
                     </span>
                   </div>
                   <h2 className="font-display text-sm sm:text-base font-bold text-white group-hover:text-amber-300 transition-colors truncate leading-tight">
@@ -157,7 +154,7 @@ export default function ResourcesPage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-slate-900/80 block">
-                    Option 2 • 100% Free
+                    100% Free Diagnostic
                   </span>
                   <h2 className="font-display text-sm sm:text-base font-black text-slate-950 truncate leading-tight">
                     Fill Questionnaire

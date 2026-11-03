@@ -127,8 +127,8 @@ export const mainNavLinks = [
       },
       {
         label: 'Resources & QR Portal',
-        subtitle: 'Brochure & Health Check-Up Questionnaire',
-        href: '/resources',
+        subtitle: 'Free Corporate Health Check-Up Questionnaire',
+        href: '/questionnaire',
         icon: 'QrCode'
       }
     ]
@@ -140,7 +140,7 @@ export const mainNavLinks = [
 export const footerLinks = {
   company: [
     { label: 'Institutional Profile', href: '/about' },
-    { label: 'Resources (Brochure & Audit)', href: '/resources' },
+    { label: 'Free Health Check-Up (Questionnaire)', href: '/questionnaire' },
     { label: 'Purpose, Vision & Mission', href: '/about' },
     { label: 'Strategic Video Reels', href: '/reels' },
     { label: '10 Ethical Principles', href: '/about' },

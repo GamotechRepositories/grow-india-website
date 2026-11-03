@@ -17,8 +17,8 @@ export const resourcesConfig = {
   // Base website URL - prioritizes Vite environment variable if set
   baseUrl: (typeof import.meta !== 'undefined' && import.meta.env?.VITE_PUBLIC_SITE_URL) || DEFAULT_PRODUCTION_BASE,
 
-  // Dedicated landing page path
-  landingPagePath: '/resources',
+  // Dedicated landing page path - directly opens Questionnaire
+  landingPagePath: '/questionnaire',
 
   // Full canonical landing page URL (this is the single URL encoded inside the QR Code)
   get landingPageUrl() {

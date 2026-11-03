@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import HomePage from '../pages/HomePage';
 import AboutPage from '../pages/AboutPage';
 import ServicesPage from '../pages/ServicesPage';
@@ -53,8 +53,8 @@ export default function AppRoutes() {
       {/* 7. Contact */}
       <Route path="/contact" element={<ContactPage />} />
 
-      {/* 8. Dedicated Resources & QR Code Gateway (Brochure & Questionnaire) */}
-      <Route path="/resources" element={<ResourcesPage />} />
+      {/* 8. Dedicated Resources & QR Code Gateway (Redirects directly to Questionnaire) */}
+      <Route path="/resources" element={<Navigate to="/questionnaire" replace />} />
       <Route path="/brochure" element={<ResourcesPage />} />
 
       {/* 404 Fallback */}
