@@ -1,67 +1,67 @@
 export const ethicsData = {
-  title: 'OUR ETHICS',
+  title: 'ETHICS & PROFESSIONAL CONDUCT',
   introduction:
-    'At GROW India, we believe that trust is the foundation of every professional relationship. Our consulting approach is guided by ethical conduct, professional responsibility, transparency and respect for every client, stakeholder and strategic partner. Our ethics are not merely principles stated in a document; they guide how we understand requirements, develop recommendations, communicate with clients, manage information, work with partners and deliver our services.',
+    'GROW is committed to maintaining ethical and responsible professional conduct across every advisory engagement, recommendation, technology integration and strategic partner relationship.',
   ethicalPrinciple: 'DO THE RIGHT THING. DELIVER WITH INTEGRITY. CREATE VALUE RESPONSIBLY.',
   principles: [
     {
       number: '01',
-      title: 'INTEGRITY',
-      statement: 'We believe: Do the right thing, even when no one is watching.'
+      title: 'HONESTY AND FAIR DEALING',
+      statement: 'We seek to communicate truthfully and avoid misleading representations.'
     },
     {
       number: '02',
-      title: 'TRANSPARENCY',
+      title: 'PROFESSIONAL INTEGRITY',
       statement:
-        'We aim to maintain transparency in: Scope of work, Roles and responsibilities, Deliverables, Engagement terms, Fees and commercial arrangements, Strategic-partner involvement, Assumptions and limitations, Project expectations.'
+        'We aim to act objectively and responsibly, without compromising professional standards for commercial advantage.'
     },
     {
       number: '03',
-      title: 'PROFESSIONAL RESPONSIBILITY',
+      title: 'CONFIDENTIALITY AND DATA RESPONSIBILITY',
       statement:
-        "We accept assignments based on our capabilities, available resources and the requirements of the engagement. Where a requirement falls outside GROW's direct expertise, we may recommend or coordinate with an appropriately qualified specialist or Strategic Partner rather than misrepresenting our capabilities."
+        'We respect client information and seek to handle business data responsibly and with appropriate safeguards.'
     },
     {
       number: '04',
-      title: 'CONFIDENTIALITY',
+      title: 'CONFLICT OF INTEREST',
       statement:
-        'Client information, business information, documents, processes, data and other sensitive materials should be handled responsibly and used only for legitimate engagement purposes, subject to applicable agreements and laws.'
+        'We aim to identify, disclose and appropriately manage potential conflicts of interest.'
     },
     {
       number: '05',
-      title: 'OBJECTIVITY & INDEPENDENCE',
+      title: 'NO MISREPRESENTATION',
       statement:
-        'Our recommendations should not be improperly influenced by: Personal interests, Undisclosed relationships, Commercial pressure, Conflicts of interest, Unreasonable external influence. Where a potential conflict of interest is identified, we aim to address it transparently and appropriately.'
+        'We do not intend to make unsupported claims about qualifications, certifications, partnerships, client relationships, capabilities or business outcomes.'
     },
     {
       number: '06',
-      title: 'CLIENT INTEREST',
+      title: 'LEGAL AND REGULATORY AWARENESS',
       statement:
-        "Our objective is to recommend what is appropriate for the client's stated requirements, scope and circumstances."
+        'We seek to conduct engagements in accordance with applicable laws and regulatory requirements.'
     },
     {
       number: '07',
-      title: 'NO FALSE PROMISES',
+      title: 'FAIR PARTNER RELATIONSHIPS',
       statement:
-        'We do not promise guaranteed business growth, guaranteed financial results, guaranteed regulatory outcomes or guaranteed implementation results where such outcomes depend on factors outside our control.'
+        'We encourage transparent responsibilities, mutually understood commercial terms and professional collaboration.'
     },
     {
       number: '08',
-      title: 'RESPECT FOR LAWS & REGULATIONS',
+      title: 'RESPONSIBLE RECOMMENDATIONS',
       statement:
-        'GROW India is committed to conducting its activities in accordance with applicable laws, regulations, contractual obligations and professional requirements. We do not encourage clients, partners or employees to bypass applicable legal or regulatory requirements.'
+        'We aim to recommend solutions based on business requirements rather than merely promoting a particular product or service.'
     },
     {
       number: '09',
-      title: 'ANTI-BRIBERY & ANTI-CORRUPTION',
+      title: 'RESPECT AND NON-DISCRIMINATION',
       statement:
-        'GROW India does not support bribery, corruption, improper payments, kickbacks or unethical inducements.'
+        'We support respectful, inclusive and professional business interactions.'
     },
     {
       number: '10',
-      title: 'RESPONSIBLE PARTNERSHIPS',
+      title: 'RESPONSIBLE TECHNOLOGY USE',
       statement:
-        "We seek to ensure that: Partner roles are clearly defined, Areas of expertise are appropriately represented, Responsibilities are understood, Client expectations are communicated clearly, Specialist work remains within the partner's area of competence, Commercial and delivery arrangements are appropriately disclosed where relevant."
+        'We encourage appropriate, transparent and responsible use of digital systems, automation and artificial intelligence.'
     }
   ]
 };

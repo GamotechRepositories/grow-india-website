@@ -1,12 +1,10 @@
-import { contactDetails } from './contact';
-
 export const mainNavLinks = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   {
     label: 'Services',
     href: '/services',
-    description: 'The 7 Core GROW Practice Divisions',
+    description: 'Complete Portfolio of 18 GROW Practice Divisions',
     children: [
       {
         code: 'GROW SHIELD',
@@ -16,46 +14,123 @@ export const mainNavLinks = [
         icon: 'ShieldCheck'
       },
       {
+        code: 'GROW GRC',
+        label: 'GROW GRC',
+        subtitle: 'Governance, Risk & Compliance',
+        href: '/services/grow-grc',
+        icon: 'Shield'
+      },
+      {
+        code: 'GROW ASSURE',
+        label: 'GROW Assure',
+        subtitle: 'Audit Readiness & Controls',
+        href: '/services/grow-assure',
+        icon: 'ClipboardCheck'
+      },
+      {
         code: 'GROW ENGINE',
         label: 'GROW Engine',
-        subtitle: 'SOPs, Systems & Process Structuring',
+        subtitle: 'SOPs & Process Engineering',
         href: '/services/grow-engine',
         icon: 'Cpu'
       },
       {
         code: 'GROW CONSULTING',
         label: 'GROW Consulting',
-        subtitle: 'Business Strategy & Growth Advisory',
+        subtitle: 'Business Strategy & Advisory',
         href: '/services/grow-consulting',
         icon: 'Briefcase'
       },
       {
         code: 'GROW SYSTEMS',
         label: 'GROW Systems',
-        subtitle: 'KPI, MIS & Performance Management',
+        subtitle: 'KPI, MIS & Performance',
         href: '/services/grow-systems',
         icon: 'Layers'
       },
       {
+        code: 'GROW TRANSFORM',
+        label: 'GROW Transform',
+        subtitle: 'Digital Transformation & ERP/CRM',
+        href: '/services/grow-transform',
+        icon: 'Workflow'
+      },
+      {
         code: 'GROW MARKETING',
         label: 'GROW Marketing',
-        subtitle: 'Branding, Advertising & Lead Generation',
+        subtitle: 'Branding & Business Promotion',
         href: '/services/grow-marketing',
         icon: 'TrendingUp'
       },
       {
         code: 'GROW SCALE',
         label: 'GROW Scale',
-        subtitle: 'Business Expansion & Revenue Systems',
+        subtitle: 'Expansion & Growth Strategy',
         href: '/services/grow-scale',
         icon: 'BarChart3'
       },
       {
         code: 'GROW LEGAL',
         label: 'GROW Legal',
-        subtitle: 'Agreements & Documentation Support',
+        subtitle: 'Legal Docs & Contracts',
         href: '/services/grow-legal',
         icon: 'Scale'
+      },
+      {
+        code: 'GROW ESG',
+        label: 'GROW ESG',
+        subtitle: 'Environmental, Social & Governance',
+        href: '/services/grow-esg',
+        icon: 'Leaf'
+      },
+      {
+        code: 'GROW PEOPLE',
+        label: 'GROW People',
+        subtitle: 'HR & People Development',
+        href: '/services/grow-people',
+        icon: 'Users'
+      },
+      {
+        code: 'GROW INTELLIGENCE',
+        label: 'GROW Intelligence',
+        subtitle: 'AI, BI & Intelligent Automation',
+        href: '/services/grow-intelligence',
+        icon: 'Brain'
+      },
+      {
+        code: 'GROW CAPITAL',
+        label: 'GROW Capital',
+        subtitle: 'Capital Advisory & Funding',
+        href: '/services/grow-capital',
+        icon: 'Landmark'
+      },
+      {
+        code: 'GROW FINANCE',
+        label: 'GROW Finance',
+        subtitle: 'Financial Management & MIS',
+        href: '/services/grow-finance',
+        icon: 'Wallet'
+      },
+      {
+        code: 'GROW GLOBAL',
+        label: 'GROW Global',
+        subtitle: 'Supply Chain & International Trade',
+        href: '/services/grow-global',
+        icon: 'Globe'
+      },
+      {
+        code: 'GROW PROJECTS',
+        label: 'GROW Projects',
+        subtitle: 'Project Management & Execution',
+        href: '/services/grow-projects',
+        icon: 'FolderKanban'
+      },
+      {
+        code: 'GROW M&A',
+        label: 'GROW M&A',
+        subtitle: 'Mergers, Valuation & Restructuring',
+        href: '/services/grow-ma',
+        icon: 'GitMerge'
       }
     ]
   },
@@ -97,7 +172,7 @@ export const mainNavLinks = [
     children: [
       {
         label: 'GROW Methodology',
-        subtitle: '6-Stage Operating Model & 9-Phase GRC',
+        subtitle: '5-Principle Approach, 6-Stage & 9-Phase GRC',
         href: '/methodology',
         icon: 'Workflow'
       },
@@ -141,21 +216,22 @@ export const footerLinks = {
   company: [
     { label: 'Institutional Profile', href: '/about' },
     { label: 'Free Health Check-Up (Questionnaire)', href: '/questionnaire' },
-    { label: 'Purpose, Vision & Mission', href: '/about' },
+    { label: 'Vision, Mission & 10 Core Values', href: '/about' },
     { label: 'Strategic Video Reels', href: '/reels' },
-    { label: '10 Ethical Principles', href: '/about' },
-    { label: 'Corporate Social Responsibility', href: '/about' },
+    { label: '10 Ethics & Conduct Principles', href: '/about' },
+    { label: 'CSR & Social Commitment', href: '/about' },
     { label: 'Clients & Strategic Partners', href: '/clients-and-partners' },
     { label: 'Contact & Advisory', href: '/contact' }
   ],
   services: [
-    { label: 'GROW Shield (Compliance & Risk)', href: '/services/grow-shield' },
-    { label: 'GROW Engine (Process & SOPs)', href: '/services/grow-engine' },
-    { label: 'GROW Consulting (Strategy)', href: '/services/grow-consulting' },
-    { label: 'GROW Systems (KPIs & MIS)', href: '/services/grow-systems' },
-    { label: 'GROW Marketing (Branding & Leads)', href: '/services/grow-marketing' },
-    { label: 'GROW Scale (Expansion Models)', href: '/services/grow-scale' },
-    { label: 'GROW Legal (Contracts & Docs)', href: '/services/grow-legal' }
+    { label: 'All 18 GROW Divisions', href: '/services' },
+    { label: 'GROW Shield & GROW GRC', href: '/services/grow-shield' },
+    { label: 'GROW Assure & GROW Legal', href: '/services/grow-assure' },
+    { label: 'GROW Engine & GROW Systems', href: '/services/grow-engine' },
+    { label: 'GROW Consulting & GROW Scale', href: '/services/grow-consulting' },
+    { label: 'GROW Transform & GROW Intelligence', href: '/services/grow-transform' },
+    { label: 'GROW Finance, Capital & M&A', href: '/services/grow-capital' },
+    { label: 'GROW Global, Projects, ESG & People', href: '/services/grow-global' }
   ],
   practiceAreas: [
     { label: 'Corporate & MSME Practice', href: '/corporate-consulting' },

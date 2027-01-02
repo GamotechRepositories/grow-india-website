@@ -4,8 +4,9 @@ export const brandIdentity = {
   acronym: 'GROW',
   positioning: 'BUSINESS GROWTH & SYSTEMS PARTNER INDIA',
   corePillars: ['Governance', 'Risk', 'Compliance', 'Systems', 'Growth'],
-  brandPromise: 'BUILDING SYSTEMS. MANAGING RISKS. DRIVING GROWTH.',
-  supportingPositioning: 'Helping Businesses Build Stronger Systems, Better Controls & Sustainable Growth',
+  brandPromise: 'BUILD SYSTEMS. MANAGE RISKS. IMPROVE PERFORMANCE. DRIVE GROWTH.',
+  supportingPositioning:
+    'Helping Businesses Establish Stronger Foundations, Improve Operational Efficiency, Manage Risks, Strengthen Governance & Pursue Sustainable Growth',
   geographicReach: 'Serving Businesses Across India',
   motto: 'Communicate with GROW to Grow.',
   registration: {
@@ -16,19 +17,24 @@ export const brandIdentity = {
 export const aboutGrowIndia = {
   title: 'ABOUT GROW INDIA',
   description:
-    'GROW India – Govind Raadhaa Organizational Wonders is a Business Growth & Systems Partner helping organizations strengthen their governance, processes, controls, performance systems, compliance mechanisms and growth models.',
+    'GROW India (Govind Raadhaa Organizational Wonders) is a business growth and systems advisory initiative focused on helping businesses establish stronger foundations, improve operational efficiency, manage risks, strengthen governance and pursue sustainable growth.',
+  extendedParagraphs: [
+    'We work with entrepreneurs, startups, small and medium enterprises (MSMEs), growing organisations, institutions and other business entities to understand their challenges and identify practical solutions across business strategy, governance, compliance, business operations, technology, marketing and organisational development.',
+    'GROW follows an integrated approach to business improvement. Instead of treating every business challenge as an isolated requirement, we aim to understand the organisation, identify gaps, structure processes, improve management systems and connect businesses with suitable professional and technology capabilities.',
+    'Our objective is to bridge the gap between business aspirations and effective execution through structured thinking, practical advisory, professional collaboration and appropriate systems.'
+  ],
   intersectionAreas: [
+    'Business Strategy',
     'Governance',
     'Risk Management',
     'Compliance',
     'Internal Controls',
-    'Business Processes',
-    'SOP & Systems Development',
-    'Performance Management',
-    'Digital Transformation',
-    'Business Strategy',
+    'Business Operations & SOPs',
+    'Performance Systems (KPIs & MIS)',
+    'Technology & AI Transformation',
     'Marketing & Growth',
-    'Organizational Scalability'
+    'Finance & Capital Advisory',
+    'Global Trade & M&A'
   ]
 };
 
@@ -36,11 +42,13 @@ export const visionMissionPurpose = {
   vision: {
     title: 'OUR VISION',
     statement:
-      'To become a trusted Business Growth & Systems Partner that helps organizations across India build resilient, well-governed, process-driven and scalable institutions capable of achieving sustainable growth, operational excellence and long-term value.',
+      'To become a trusted and recognised business growth and systems partner, enabling organisations to build resilient foundations, adopt better governance, embrace innovation, improve performance and achieve sustainable growth.',
+    ecosystemNote:
+      'We envision an ecosystem where businesses of different sizes have access to structured business guidance, professional capabilities, effective systems and opportunities to grow responsibly.',
     visionMeans: [
       {
-        title: 'Stronger Organizations',
-        description: 'Organizations built on sound systems, processes and controls.'
+        title: 'Stronger Foundations',
+        description: 'Organisations built on sound systems, reliable processes and internal controls.'
       },
       {
         title: 'Sustainable Growth',
@@ -52,81 +60,304 @@ export const visionMissionPurpose = {
       },
       {
         title: 'Good Governance',
-        description: 'Clear accountability, authority, transparency and decision-making.'
+        description: 'Clear accountability, defined responsibilities, transparency and sound decision-making.'
       },
       {
-        title: 'Organizational Resilience',
+        title: 'Organisational Resilience',
         description: 'Better preparedness for business, operational, regulatory and market risks.'
       },
       {
-        title: 'Long-Term Value',
-        description: 'Creating systems and capabilities that continue to benefit organizations beyond individual projects.'
+        title: 'Ecosystem Access',
+        description: 'Structured business guidance, professional capabilities and responsible growth opportunities.'
       }
     ]
   },
   mission: {
     title: 'OUR MISSION',
     statement:
-      'To help businesses, government organizations and public-sector institutions strengthen Governance, Risk, Compliance, Processes, Systems and Performance by providing practical consulting, structured frameworks, implementation support and integrated solutions that enable better decisions, stronger controls, improved efficiency and sustainable growth.',
+      'Our mission is to help organisations become better structured, better managed, more compliant, operationally efficient and growth-oriented.',
     focusAreas: [
       {
-        title: '1. BUILD STRONGER SYSTEMS',
-        description:
-          'Develop practical SOPs, processes, workflows, controls and management systems that make organizations more structured and less dependent on individuals.'
+        title: '1. IDENTIFY STRATEGIC & OPERATIONAL GAPS',
+        description: 'Help businesses identify organisational, operational and strategic gaps.'
       },
       {
-        title: '2. STRENGTHEN GOVERNANCE',
-        description:
-          'Establish clearer responsibilities, authorities, accountability, decision-making and management-review mechanisms.'
+        title: '2. PROMOTE GOVERNANCE, RISK & COMPLIANCE',
+        description: 'Promote sound governance, risk management and compliance practices.'
       },
       {
-        title: '3. MANAGE RISKS PROACTIVELY',
-        description:
-          'Help organizations identify, assess, control and monitor operational, compliance, business and strategic risks.'
+        title: '3. DEVELOP PROCESSES, SOPS & SYSTEMS',
+        description: 'Support the development of efficient business processes, SOPs and management systems.'
       },
       {
-        title: '4. IMPROVE COMPLIANCE & CONTROLS',
-        description:
-          'Support organizations in developing stronger compliance processes, internal controls, audit readiness and corrective-action mechanisms.'
+        title: '4. ENCOURAGE DIGITAL TRANSFORMATION',
+        description: 'Encourage appropriate adoption of technology, automation and digital transformation.'
       },
       {
-        title: '5. ENABLE PERFORMANCE',
-        description:
-          'Create KPI, KRA, MIS, dashboard and performance-management frameworks that convert organizational objectives into measurable outcomes.'
+        title: '5. IMPROVE PERFORMANCE WITH KPIS & MIS',
+        description: 'Improve business performance through structured planning, KPIs and management information systems.'
       },
       {
-        title: '6. DRIVE PROCESS & DIGITAL TRANSFORMATION',
-        description:
-          'Help organizations simplify, standardize, digitize and continuously improve their processes through business-led transformation.'
+        title: '6. SUPPORT GROWTH & EXPANSION',
+        description: 'Support business development, market positioning, customer acquisition and expansion.'
       },
       {
-        title: '7. ENABLE SUSTAINABLE GROWTH',
-        description:
-          'Help organizations build the systems, capabilities and operating structures required to expand while maintaining control, quality and performance.'
+        title: '7. CONNECT SPECIALIST CAPABILITIES',
+        description: 'Connect organisations with suitable professional, technical and implementation partners.'
       },
       {
-        title: '8. CONNECT SPECIALIST CAPABILITIES',
-        description:
-          'Through the Strategic Partner Ecosystem, collaborate with specialized organizations where technology, digital marketing, software or other specialist capabilities are required, while maintaining clear roles and responsibilities.'
+        title: '8. PROMOTE RESPONSIBLE ENTREPRENEURSHIP',
+        description: 'Promote responsible entrepreneurship, ethical business practices and sustainable development.'
       }
     ]
   },
   corePurpose: {
-    title: 'OUR CORE PURPOSE',
+    title: 'OUR CORE PURPOSE & APPROACH',
     statement: 'BUILD SYSTEMS. MANAGE RISKS. IMPROVE PERFORMANCE. DRIVE GROWTH.',
     transitions: [
       { from: 'People Dependency', to: 'Process Dependency' },
-      { from: 'Reactive Management', to: 'Proactive Management' },
-      { from: 'Unstructured Operations', to: 'Standardized Systems' },
+      { from: 'Reactive Management', to: 'Proactive Risk Control' },
+      { from: 'Unstructured Operations', to: 'Standardized SOPs' },
       { from: 'Weak Controls', to: 'Strong Governance' },
-      { from: 'Limited Visibility', to: 'Measurable Performance' },
+      { from: 'Limited Visibility', to: 'KPI & MIS Dashboards' },
       { from: 'Uncontrolled Growth', to: 'Scalable & Sustainable Growth' }
     ]
   },
   corePhilosophy: {
-    title: 'OUR CORE PHILOSOPHY',
-    statement: 'Build Systems. Manage Risks. Improve Performance. Drive Sustainable Growth.'
+    title: 'OUR PHILOSOPHY',
+    statement:
+      'We believe that sustainable growth is built on strong foundations. A business cannot achieve long-term success through sales and marketing alone—it requires sound governance, defined responsibilities, reliable processes, risk awareness, financial discipline, technology, capable people and continuous performance monitoring.',
+    beliefs: [
+      'Strong systems support sustainable growth.',
+      'Good governance builds organisational confidence.',
+      'Risk awareness improves business resilience.',
+      'Efficient processes improve productivity.',
+      'Technology should create practical business value.',
+      'Collaboration can extend organisational capabilities.',
+      'Performance should be measured and continuously improved.',
+      'Ethical conduct and transparency are essential to lasting business relationships.'
+    ]
   }
+};
+
+export const fivePrincipleApproach = {
+  title: 'OUR 5-PRINCIPLE APPROACH',
+  subtitle: 'Our approach is built around five broad principles connecting diagnosis with sustainable growth:',
+  principles: [
+    {
+      step: '01',
+      title: 'UNDERSTAND',
+      description: 'Assess the business, its objectives, challenges and existing operating environment.'
+    },
+    {
+      step: '02',
+      title: 'STRUCTURE',
+      description: 'Develop suitable business processes, SOPs, governance frameworks and management systems.'
+    },
+    {
+      step: '03',
+      title: 'STRENGTHEN',
+      description: 'Identify operational, compliance and business risks and recommend appropriate controls.'
+    },
+    {
+      step: '04',
+      title: 'TRANSFORM',
+      description: 'Explore technology, automation, digital systems and performance-management opportunities.'
+    },
+    {
+      step: '05',
+      title: 'GROW',
+      description: 'Support business development, market positioning, customer acquisition and expansion initiatives.'
+    }
+  ]
+};
+
+export const whoWeServeList = {
+  title: 'WHO WE SERVE',
+  subtitle: 'GROW works with and seeks to support organisations across diverse stages and sectors:',
+  segments: [
+    'Entrepreneurs and business owners',
+    'Startups and early-stage ventures',
+    'Small and medium enterprises',
+    'MSMEs and growing businesses',
+    'Educational and professional institutions',
+    'Service-based organisations',
+    'Manufacturing and trading businesses',
+    'Technology and digital businesses',
+    'Organisations seeking operational improvement and business transformation',
+    'Businesses exploring new markets, partnerships and expansion opportunities'
+  ]
+};
+
+export const coreValuesData = {
+  title: 'OUR CORE VALUES',
+  subtitle: 'Our values guide our conduct, decisions, relationships and approach to delivering business solutions.',
+  values: [
+    {
+      title: 'Integrity',
+      description: 'Acting honestly, ethically and responsibly in every professional engagement.'
+    },
+    {
+      title: 'Transparency',
+      description: 'Maintaining clarity in communication, expectations, scope, responsibilities and commercial arrangements.'
+    },
+    {
+      title: 'Accountability',
+      description: 'Taking responsibility for agreed commitments and maintaining professional discipline.'
+    },
+    {
+      title: 'Excellence',
+      description: 'Striving for quality, accuracy, continuous improvement and meaningful outcomes.'
+    },
+    {
+      title: 'Innovation',
+      description: 'Encouraging practical innovation, technology adoption and new approaches to business challenges.'
+    },
+    {
+      title: 'Collaboration',
+      description: 'Building productive relationships with clients, professionals, institutions and technology partners.'
+    },
+    {
+      title: 'Customer Commitment',
+      description: 'Understanding client requirements and focusing on relevant, practical and requirement-based solutions.'
+    },
+    {
+      title: 'Confidentiality',
+      description: 'Respecting the privacy and confidentiality of business information entrusted to us.'
+    },
+    {
+      title: 'Sustainability',
+      description: 'Encouraging responsible growth, resource efficiency and long-term organisational resilience.'
+    },
+    {
+      title: 'Continuous Learning',
+      description: 'Remaining receptive to new knowledge, changing business environments and evolving professional practices.'
+    }
+  ]
+};
+
+export const clientCommitmentsData = {
+  title: 'OUR COMMITMENT TO CLIENTS',
+  subtitle: 'GROW seeks to establish professional relationships based on trust, clarity and mutual understanding.',
+  commitments: [
+    "Understanding the client's business requirements before recommending solutions.",
+    'Maintaining clarity regarding the scope and limitations of each engagement.',
+    'Establishing mutually agreed deliverables and commercial terms.',
+    'Maintaining appropriate communication and progress coordination.',
+    'Respecting confidentiality and handling information responsibly.',
+    'Identifying suitable professional or technology capabilities where required.',
+    'Avoiding unsupported guarantees of business, financial or regulatory outcomes.',
+    'Encouraging measurable improvement and practical implementation.'
+  ],
+  objective:
+    'Our objective is not simply to recommend solutions, but to help clients identify workable pathways towards better business management and performance.'
+};
+
+export const institutionalPillarsData = {
+  sustainability: {
+    title: 'SUSTAINABILITY & RESPONSIBLE GROWTH',
+    description:
+      'We believe that business growth should be economically viable, socially responsible and environmentally conscious.',
+    points: [
+      'Long-term business resilience',
+      'Responsible governance and decision-making',
+      'Resource optimisation and operational efficiency',
+      'Ethical supply-chain and partner relationships',
+      'Environmental and social considerations',
+      'Responsible technology and data practices',
+      'Sustainable financial and operational planning'
+    ]
+  },
+  innovationAI: {
+    title: 'INNOVATION, TECHNOLOGY & ARTIFICIAL INTELLIGENCE',
+    description:
+      'Through GROW INTELLIGENCE and suitable technology collaborations, we explore practical applications of emerging technologies based on business suitability, feasibility and cost considerations.',
+    points: [
+      'Artificial Intelligence and AI-enabled business solutions',
+      'Intelligent chatbots and virtual business assistants',
+      'Business process automation',
+      'ERP, CRM and enterprise technology advisory',
+      'Digital workflow and system integration',
+      'Business intelligence and data analytics',
+      'KPI and performance dashboards',
+      'Technology-enabled customer engagement',
+      'Digital marketing and lead-generation systems'
+    ]
+  },
+  partnershipPhilosophy: {
+    title: 'OUR PARTNERSHIP PHILOSOPHY',
+    description:
+      'Our partnership philosophy is based on mutual value creation, transparency, accountability, ethical conduct and clearly defined responsibilities.',
+    partners: [
+      'Management and business consulting professionals',
+      'Legal, financial and compliance professionals',
+      'Technology developers and IT solution providers',
+      'Digital marketing and branding agencies',
+      'ERP, CRM and automation providers',
+      'Educational and institutional organisations',
+      'Financial and business advisory organisations',
+      'Industry associations and entrepreneurship networks',
+      'Specialist consultants and implementation partners'
+    ]
+  },
+  qualityImprovement: {
+    title: 'QUALITY & CONTINUOUS IMPROVEMENT',
+    description:
+      'Quality is not limited to the completion of a deliverable; it involves relevance, practicality, clarity and usability.',
+    points: [
+      'Clearly defined engagement objectives',
+      'Structured documentation and deliverables',
+      'Appropriate review and validation',
+      'Process consistency and standardisation',
+      'Performance measurement',
+      'Feedback-based improvement',
+      'Responsible implementation coordination',
+      'Continuous learning and capability development'
+    ]
+  },
+  governanceAccountability: {
+    title: 'GOVERNANCE & ACCOUNTABILITY',
+    description:
+      'Organisations benefit from clearly defined responsibilities, appropriate authority structures, documented processes, internal controls and transparent decision-making.',
+    points: [
+      'Organisational structures and responsibility mapping',
+      'Delegation of Authority frameworks',
+      'Policies, SOPs and process documentation',
+      'Risk identification and control frameworks',
+      'Compliance monitoring structures',
+      'Management reporting and review mechanisms',
+      'Performance measurement and accountability systems',
+      'Audit readiness and documentation support'
+    ]
+  },
+  aspirationsAndPromise: {
+    title: 'LONG-TERM ASPIRATIONS & OUR PROMISE',
+    aspirations: [
+      'Expanding access to structured business advisory for MSMEs and growing enterprises',
+      'Building a reliable network of specialist professional and technology partners',
+      'Promoting governance-oriented and systems-driven business management',
+      'Supporting digital transformation and responsible AI adoption',
+      'Developing practical business assessment and performance-improvement frameworks',
+      'Encouraging entrepreneurship and business ecosystem development',
+      'Contributing to responsible and sustainable business growth'
+    ],
+    promise: [
+      'We believe every organisation has the potential to improve, evolve and grow when supported by the right understanding, systems, expertise and direction.',
+      'GROW seeks to bring these elements together through structured thinking, professional collaboration and practical business solutions.',
+      'We do not believe in one-size-fits-all recommendations. We believe in understanding the business, identifying its actual requirements and exploring solutions that are appropriate to its objectives and operating environment.'
+    ]
+  }
+};
+
+export const corporateDisclaimer = {
+  title: 'IMPORTANT CORPORATE & PROFESSIONAL DISCLAIMER',
+  paragraphs: [
+    'GROW India is a business growth and systems advisory initiative. The nature and extent of services provided under each engagement depend on the agreed scope, available capabilities and applicable professional requirements.',
+    'Specialised legal, taxation, audit, financial, investment, certification and other regulated professional services will be undertaken or delivered only through appropriately qualified and authorised professionals wherever required.',
+    'Technology products, platforms and implementation services may be provided through independent technology partners. Their respective responsibilities, warranties, service commitments and commercial terms will be governed by the applicable engagement or partner agreement.',
+    'No business, financial, funding, regulatory or commercial outcome is guaranteed unless expressly agreed in a valid written arrangement and legally permissible.',
+    'All engagements remain subject to applicable laws, mutually agreed terms and professional standards.'
+  ]
 };
 
 export const strategicObjectives = {
@@ -205,26 +436,24 @@ export const strategicObjectives = {
       ]
     },
     {
-      title: '7. SUPPORT DIGITAL TRANSFORMATION',
+      title: '7. SUPPORT DIGITAL & AI TRANSFORMATION',
       points: [
-        'Digitization',
-        'Workflow automation',
+        'Digitization & automation',
+        'AI-enabled solutions & chatbots',
         'Document management',
-        'ERP/CRM implementation',
-        'Technology-enabled processes',
-        'AI-assisted administrative processes',
+        'ERP/CRM alignment',
+        'Business intelligence & analytics',
         'Digital reporting'
       ]
     },
     {
-      title: '8. ENABLE SUSTAINABLE GROWTH',
+      title: '8. ENABLE SUSTAINABLE & GLOBAL GROWTH',
       points: [
-        'Growth strategies',
-        'Expansion frameworks',
-        'Revenue-growth systems',
-        'Business-development processes',
+        'Growth & market entry strategies',
+        'Procurement & supply-chain systems',
+        'Import-export & global trade support',
+        'Capital & M&A facilitation',
         'Customer-acquisition systems',
-        'Scalability models',
         'Partnership strategies'
       ]
     },
@@ -243,7 +472,7 @@ export const strategicObjectives = {
     {
       title: '10. PROVIDE INTEGRATED SOLUTIONS',
       points: [
-        "Use GROW's Strategic Partner Ecosystem where appropriate to connect clients with specialist capabilities while maintaining clear roles, responsibilities and coordinated delivery."
+        "Use GROW's 18 service divisions and Strategic Partner Ecosystem where appropriate to connect clients with specialist capabilities while maintaining clear roles, responsibilities and coordinated delivery."
       ]
     }
   ]
@@ -350,22 +579,22 @@ export const whyGrowIndia = {
     'Governance',
     'Risk',
     'Compliance',
-    'Processes',
-    'Systems',
-    'Performance',
-    'Digital Transformation',
-    'Growth'
+    'Processes & SOPs',
+    'Performance & MIS',
+    'Finance & Capital',
+    'Digital & AI Transformation',
+    'Global & M&A Growth'
   ],
   conclusion:
     'This integrated approach enables organizations to address operational problems from multiple perspectives rather than treating each issue as an isolated problem.'
 };
 
 export const brandPromiseSection = {
-  title: 'OUR BRAND PROMISE',
-  promise: 'BUILDING SYSTEMS. MANAGING RISKS. DRIVING GROWTH.',
-  belief: 'We believe sustainable growth does not come only from increasing sales. It comes from building an organization capable of managing growth.',
-  formula: 'Strategy + Systems + People + Processes + Controls + Technology + Performance',
-  tagline: 'GROW India brings these elements together through an integrated consulting approach.'
+  title: 'OUR PROMISE',
+  promise: 'BUILD SYSTEMS. MANAGE RISKS. IMPROVE PERFORMANCE. DRIVE GROWTH.',
+  belief: 'We believe that sustainable growth is built on strong foundations—not sales and marketing alone.',
+  formula: 'Strategy + Governance + Systems + Controls + Finance + Technology + People + Performance',
+  tagline: 'GROW India brings these elements together through 18 specialised service divisions and an integrated advisory approach.'
 };
 
 export const callToActionData = {

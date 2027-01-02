@@ -6,11 +6,11 @@ export function PracticeWeightagePieChart() {
   const [activeSlice, setActiveSlice] = useState(0);
 
   const data = [
-    { label: 'GRC & Risk Governance (GROW Shield)', value: 25, color: '#f59e0b', text: 'Statutory registers, compliance audits, DoA matrices & board oversight.' },
-    { label: 'SOPs & Process Engineering (GROW Engine)', value: 25, color: '#10b981', text: 'Step-by-step SOP manuals, RACI matrices, checklists & zero person-dependency.' },
-    { label: 'MIS Cockpit & KPI Visibility (GROW Systems)', value: 20, color: '#3b82f6', text: 'Departmental scorecards, role KPIs, executive dashboards & MMR cadences.' },
-    { label: 'Strategic Business Model Growth (GROW Consulting)', value: 15, color: '#8b5cf6', text: 'Promoter advisory, margin diagnostics, restructuring & 1-3 year roadmaps.' },
-    { label: 'Multi-Unit Scale & Replicability (GROW Scale)', value: 15, color: '#ec4899', text: 'Turnkey replication playbooks, dealer governance & expansion control.' }
+    { label: 'Governance, GRC, Legal & Assurance (Shield, GRC, Assure, Legal)', value: 25, color: '#f59e0b', text: 'Statutory compliance, Delegation of Authority, ERM registers, audit readiness & contractual protection.' },
+    { label: 'SOPs, Strategy & Execution (Engine, Consulting, Projects)', value: 25, color: '#10b981', text: 'Step-by-step SOP manuals, strategic planning, RACI matrices, WBS & operational structuring.' },
+    { label: 'Systems, Digital, AI & Marketing (Systems, Transform, Intelligence, Marketing)', value: 20, color: '#3b82f6', text: 'KPI/MIS scorecards, ERP/CRM alignment, AI chatbots, intelligent automation & brand funnels.' },
+    { label: 'Global Trade, Scale & M&A (Scale, Global, M&A)', value: 15, color: '#8b5cf6', text: 'Market expansion, procurement & supply chain, import-export facilitation & strategic transactions.' },
+    { label: 'Finance, Capital, People & ESG (Finance, Capital, People, ESG)', value: 15, color: '#ec4899', text: 'Cash-flow & financial MIS, funding readiness, HR systems & sustainability roadmaps.' }
   ];
 
   // Calculate SVG Pie Segments (Circumference calculation for r=80)

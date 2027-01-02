@@ -22,7 +22,15 @@ import {
   GraduationCap,
   Handshake,
   Film,
-  QrCode
+  QrCode,
+  ClipboardCheck,
+  Leaf,
+  Users,
+  Brain,
+  Wallet,
+  Globe,
+  FolderKanban,
+  GitMerge
 } from 'lucide-react';
 import { mainNavLinks } from '../../data/navigation';
 import { contactDetails } from '../../data/contact';
@@ -32,6 +40,7 @@ import Button from '../ui/Button';
 
 const iconMap = {
   ShieldCheck,
+  Shield,
   Cpu,
   Briefcase,
   Layers,
@@ -45,7 +54,15 @@ const iconMap = {
   GraduationCap,
   Handshake,
   Film,
-  QrCode
+  QrCode,
+  ClipboardCheck,
+  Leaf,
+  Users,
+  Brain,
+  Wallet,
+  Globe,
+  FolderKanban,
+  GitMerge
 };
 
 export default function Navbar() {
@@ -149,7 +166,7 @@ export default function Navbar() {
                       {/* Dropdown Menu Canvas */}
                       <div
                         className={`absolute left-0 top-full pt-2 opacity-0 translate-y-1 invisible group-hover:opacity-100 group-hover:translate-y-0 group-hover:visible transition-all duration-200 z-50 ${
-                          isServices ? 'w-[560px] -left-24' : 'w-80'
+                          isServices ? 'w-[760px] -left-48' : 'w-80'
                         }`}
                       >
                         <div className="bg-[#0A1128] rounded-2xl shadow-2xl border border-amber-500/30 p-3.5 backdrop-blur-xl">
@@ -168,7 +185,7 @@ export default function Navbar() {
                             )}
                           </div>
 
-                          <div className={isServices ? 'grid grid-cols-2 gap-2' : 'space-y-1.5'}>
+                          <div className={isServices ? 'grid grid-cols-3 gap-1.5 max-h-[70vh] overflow-y-auto pr-1' : 'space-y-1.5'}>
                             {item.children.map((child) => {
                               const isCurrent = location.pathname === child.href;
                               const IconComponent = iconMap[child.icon] || ShieldCheck;
@@ -291,25 +308,37 @@ export default function Navbar() {
 
                     {isOpenMobile && (
                       <div className="pl-2 pr-1 py-2 space-y-1.5 bg-slate-950 rounded-xl my-1 border border-slate-800">
-                        {item.children.map((child) => {
-                          const IconComponent = iconMap[child.icon] || ShieldCheck;
-                          return (
-                            <Link
-                              key={child.href}
-                              to={child.href}
-                              onClick={closeMenu}
-                              className="flex items-center gap-3 px-3 py-2 text-xs font-semibold text-slate-200 hover:text-amber-400 hover:bg-slate-900 rounded-lg transition-colors"
-                            >
-                              <IconComponent className="w-4 h-4 text-amber-400 shrink-0" />
-                              <div>
-                                <span className="text-white block">{child.label}</span>
-                                <span className="text-[10px] text-slate-400 block font-normal">
-                                  {child.subtitle}
-                                </span>
-                              </div>
-                            </Link>
-                          );
-                        })}
+                        {item.label === 'Services' && (
+                          <Link
+                            to="/services"
+                            onClick={closeMenu}
+                            className="flex items-center justify-between px-3 py-2 text-xs font-black text-amber-400 bg-amber-500/10 border border-amber-500/30 rounded-lg mb-1"
+                          >
+                            <span>View All 18 Divisions</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        )}
+                        <div className={item.label === 'Services' ? 'grid grid-cols-1 sm:grid-cols-2 gap-1 max-h-[50vh] overflow-y-auto pr-1' : 'space-y-1.5'}>
+                          {item.children.map((child) => {
+                            const IconComponent = iconMap[child.icon] || ShieldCheck;
+                            return (
+                              <Link
+                                key={child.href}
+                                to={child.href}
+                                onClick={closeMenu}
+                                className="flex items-center gap-3 px-3 py-2 text-xs font-semibold text-slate-200 hover:text-amber-400 hover:bg-slate-900 rounded-lg transition-colors"
+                              >
+                                <IconComponent className="w-4 h-4 text-amber-400 shrink-0" />
+                                <div className="min-w-0">
+                                  <span className="text-white block truncate">{child.label}</span>
+                                  <span className="text-[10px] text-slate-400 block font-normal truncate">
+                                    {child.subtitle}
+                                  </span>
+                                </div>
+                              </Link>
+                            );
+                          })}
+                        </div>
                       </div>
                     )}
                   </div>

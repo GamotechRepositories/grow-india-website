@@ -25,7 +25,7 @@ export default function AppRoutes() {
       {/* 2. About */}
       <Route path="/about" element={<AboutPage />} />
 
-      {/* 3. Services Suite & Individual 7 Division Deep-Dives */}
+      {/* 3. Services Suite & Individual 18 Division Deep-Dives */}
       <Route path="/services" element={<ServicesPage />} />
       <Route path="/services/:slug" element={<ServiceDetailPage />} />
 

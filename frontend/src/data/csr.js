@@ -1,54 +1,51 @@
 export const csrData = {
-  title: 'OUR CSR',
+  title: 'CORPORATE SOCIAL RESPONSIBILITY (CSR) & SOCIAL COMMITMENT',
   introduction:
-    'At GROW India, we believe that business growth should create value not only for organizations, but also for people, communities and society.',
+    'GROW recognises that responsible business growth should contribute positively to society and the broader business ecosystem.',
   csrVision: {
     title: '1. OUR CSR VISION',
     statement:
-      'To contribute to an inclusive, skilled, responsible and sustainable society by using our knowledge, professional capabilities, partnerships and resources to create meaningful opportunities for people and communities.'
+      'To contribute to an inclusive, skilled, responsible and sustainable society by promoting responsible entrepreneurship, awareness, education and sustainable business practices.'
   },
   csrMission: {
-    title: '2. OUR CSR MISSION',
+    title: '2. OUR CSR PHILOSOPHY',
     statement:
-      "To use GROW India's expertise in business systems, governance, processes, technology, performance and professional development to support social development, employability, entrepreneurship, education and community-oriented initiatives. Our CSR approach focuses on creating capability rather than dependency."
+      'Our CSR and social commitment philosophy focuses on promoting inclusive development, responsible entrepreneurship, awareness, education and sustainable business practices through suitable collaborations, awareness programmes, professional networks and social-impact partnerships.'
   },
   csrObjectives: [
     {
-      title: '1. SUPPORT EDUCATION',
+      title: '1. ENTREPRENEURSHIP DEVELOPMENT',
       description:
-        'Promote access to learning, professional knowledge and practical skills, particularly where such support can improve future opportunities.'
+        'Encouraging entrepreneurship and self-employment, supporting aspiring entrepreneurs through awareness and business guidance initiatives, and promoting responsible business planning and management practices.'
     },
     {
-      title: '2. PROMOTE SKILL DEVELOPMENT',
+      title: '2. MSME DEVELOPMENT',
       description:
-        'Support employability and career-readiness through: Professional skills, Digital skills, Communication skills, Business-process awareness, Workplace readiness, Entrepreneurship awareness.'
+        'Promoting awareness of governance, compliance and operational management; encouraging formalisation, process improvement and business resilience; and supporting access to relevant professional and technology ecosystems.'
     },
     {
-      title: '3. SUPPORT ENTREPRENEURSHIP',
+      title: '3. EDUCATION & SKILL DEVELOPMENT',
       description:
-        'Encourage aspiring entrepreneurs and small businesses through appropriate knowledge-sharing initiatives covering: Business planning, Process development, Basic governance, Financial awareness, Digital adoption, Marketing fundamentals, Business systems.'
+        'Promoting business awareness and practical learning; supporting entrepreneurship, employability and professional development initiatives; and encouraging digital literacy and responsible technology adoption.'
     },
     {
-      title: '4. SUPPORT MSMEs & SMALL BUSINESSES',
+      title: '4. DIGITAL INCLUSION',
       description:
-        'Where appropriate, GROW may undertake knowledge-sharing or awareness initiatives that help small businesses understand the importance of: SOPs, Internal controls, Compliance, Risk management, KPI/MIS, Digital systems, Sustainable growth.'
+        'Encouraging access to digital tools and technology-enabled business solutions while promoting awareness of cybersecurity, data responsibility and digital safety.'
     },
     {
-      title: '5. PROMOTE DIGITAL INCLUSION',
+      title: '5. ENVIRONMENTAL RESPONSIBILITY',
       description:
-        'Encourage responsible access to digital knowledge and technology, particularly among individuals and communities that may benefit from improved digital capability.'
+        'Encouraging resource efficiency, responsible operations and sustainable business practices, and promoting awareness of environmental considerations in organisational decision-making.'
     },
     {
-      title: '6. ENCOURAGE EMPLOYABILITY',
+      title: '6. COMMUNITY DEVELOPMENT',
       description:
-        'Support initiatives that help students, graduates, job seekers and early-career professionals become better prepared for the workplace.'
-    },
-    {
-      title: '7. SUPPORT COMMUNITY DEVELOPMENT',
-      description:
-        'Participate in appropriate community-oriented initiatives through direct activities, collaborations, donations or partnerships, subject to available resources and applicable requirements.'
+        'Exploring initiatives that support underserved entrepreneurs, students and communities, and encouraging professional volunteering, knowledge sharing and collaborative development programmes.'
     }
   ],
+  csrNotice:
+    'GROW intends to explore these initiatives through suitable collaborations, awareness programmes, professional networks and social-impact partnerships, subject to available resources and applicable requirements. CSR-related initiatives do not automatically imply that GROW is a CSR-implementing agency or eligible CSR partner under applicable statutory provisions. Any formal CSR implementation or funding arrangement will be undertaken only after assessing the relevant legal and regulatory requirements.',
   csrStatement: 'We believe growth becomes more meaningful when it creates value beyond the organization.',
   csrPhilosophy: 'GROW Businesses. GROW People. GROW Communities.'
 };

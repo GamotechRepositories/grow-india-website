@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Compass, Shield, Target, ArrowRight, CheckCircle2, ArrowRightCircle, Sparkles, Award } from 'lucide-react';
 import SectionTitle from '../ui/SectionTitle';
 import Button from '../ui/Button';
-import { aboutGrowIndia, visionMissionPurpose, valueDelivered } from '../../data/brand';
+import { aboutGrowIndia, visionMissionPurpose, valueDelivered, fivePrincipleApproach, coreValuesData } from '../../data/brand';
 
 export default function ExecutiveSummarySection() {
   const [activeTab, setActiveTab] = useState('purpose');
@@ -20,16 +20,16 @@ export default function ExecutiveSummarySection() {
           align="center"
         />
 
-        {/* 11 Intersection Areas Ribbon - Compact */}
-        <div className="mt-6 mb-8 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+        {/* 11 Intersection Areas Ribbon - Horizontal Scroll on Mobile */}
+        <div className="mt-6 mb-6 p-3.5 sm:p-4 rounded-2xl bg-slate-50 border border-slate-200">
           <span className="text-[11px] font-bold uppercase tracking-wider text-amber-700 block mb-2 text-center">
             GROW India works at the intersection of:
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-1.5">
+          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:flex-wrap sm:justify-center sm:overflow-visible">
             {aboutGrowIndia.intersectionAreas.map((area, idx) => (
               <span
                 key={idx}
-                className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-xs"
+                className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-xs whitespace-nowrap shrink-0"
               >
                 {area}
               </span>
@@ -39,7 +39,7 @@ export default function ExecutiveSummarySection() {
 
         {/* 3-Tab Interactive Navigation */}
         <div className="flex justify-center mb-6">
-          <div className="inline-flex p-1.5 rounded-2xl bg-slate-100 border border-slate-200 shadow-inner flex-wrap justify-center gap-1">
+          <div className="grid grid-cols-1 sm:inline-flex p-1.5 rounded-2xl bg-slate-100 border border-slate-200 shadow-inner w-full sm:w-auto gap-1">
             <button
               type="button"
               onClick={() => setActiveTab('purpose')}
@@ -108,6 +108,36 @@ export default function ExecutiveSummarySection() {
                     <span className="text-xs text-amber-300 font-bold">{item.to}</span>
                   </div>
                 ))}
+              </div>
+
+              {/* 5-Principle Approach Strip */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-left pt-2">
+                {fivePrincipleApproach.principles.map((p) => (
+                  <div key={p.step} className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start gap-3 lg:block lg:space-y-1">
+                    <span className="font-mono text-xs font-bold text-amber-400 shrink-0 lg:block">{p.step}</span>
+                    <div className="space-y-0.5">
+                      <strong className="font-display text-xs sm:text-sm font-extrabold text-white block">{p.title}</strong>
+                      <span className="text-xs text-slate-300 leading-relaxed block">{p.description}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* 10 Core Values Badges */}
+              <div className="pt-2">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-amber-400 block text-center mb-2">
+                  Our 10 Core Values
+                </span>
+                <div className="flex flex-wrap justify-center gap-1.5">
+                  {coreValuesData.values.map((val) => (
+                    <span
+                      key={val.title}
+                      className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-[11px] font-semibold text-slate-200"
+                    >
+                      {val.title}
+                    </span>
+                  ))}
+                </div>
               </div>
 
               {/* Philosophy quote */}

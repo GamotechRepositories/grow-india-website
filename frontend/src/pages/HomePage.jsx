@@ -1,4 +1,4 @@
-import { Sparkles, Clock, FileText, Lock, Award, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Sparkles, Clock, FileText, Lock, Award, ArrowRight } from 'lucide-react';
 import PageLayout from '../components/layout/PageLayout';
 import HeroSection from '../components/sections/HeroSection';
 import BusinessChallengesSection from '../components/sections/BusinessChallengesSection';
@@ -88,7 +88,7 @@ export default function HomePage() {
       {/* 3. Operational Vulnerability vs Systems Advantage (Punchy 4-Card Contrast) */}
       <BusinessChallengesSection />
 
-      {/* 4. The 7 Core GROW Practice Hub (Interactive Division Canvas) */}
+      {/* 4. Complete Portfolio of 18 GROW Service Divisions (Interactive Division Canvas) */}
       <CoreDivisionsSection />
 
       {/* 5. Strategic Video Reels & Masterclass Shorts Showcase (20 Educational Videos) */}

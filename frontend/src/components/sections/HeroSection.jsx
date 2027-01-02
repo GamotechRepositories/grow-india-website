@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, ShieldCheck, Cpu, Layers, TrendingUp, CheckCircle2, PhoneCall, Sparkles, Network } from 'lucide-react';
+import { ShieldCheck, Cpu, Layers, TrendingUp, CheckCircle2, PhoneCall, Sparkles, Network } from 'lucide-react';
 import Button from '../ui/Button';
 import { brandIdentity } from '../../data/brand';
 import { contactDetails } from '../../data/contact';
@@ -55,53 +55,53 @@ export default function HeroSection() {
       {/* Subtle Ambient Radial Glow */}
       <div className="absolute -top-32 left-1/4 w-[600px] h-[350px] bg-amber-500/10 blur-[130px] rounded-full pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-20 lg:pb-28">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-14 sm:pb-16 lg:pt-20 lg:pb-28">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
           
           {/* Left Hero Content */}
-          <div className="lg:col-span-7 space-y-6 text-left">
+          <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-left">
             {/* Top Badges */}
             <div className="flex flex-wrap items-center gap-2">
               <a
                 href="#free-audit"
-                className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase tracking-wider shadow-md hover:bg-amber-300 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1 rounded-full bg-amber-400 text-slate-950 text-[11px] sm:text-xs font-black uppercase tracking-wider shadow-md hover:bg-amber-300 transition-colors cursor-pointer"
               >
                 <Sparkles className="w-3.5 h-3.5 text-slate-950 fill-slate-950 animate-pulse" />
-                <span>★ 100% FREE CORPORATE HEALTH CHECK-UP</span>
+                <span>★ 100% FREE HEALTH CHECK-UP</span>
               </a>
-              <span className="inline-flex items-center px-3 py-1 rounded-full bg-slate-900/80 border border-slate-800 text-slate-400 text-xs font-medium">
+              <span className="inline-flex items-center px-2.5 sm:px-3 py-1 rounded-full bg-slate-900/80 border border-slate-800 text-slate-400 text-[11px] sm:text-xs font-medium">
                 UDYAM: {contactDetails.udyamRegistration}
               </span>
             </div>
 
             {/* Main Brand Title & Promise */}
-            <div className="space-y-3">
-              <span className="text-xs font-bold uppercase tracking-widest text-slate-400 block">
+            <div className="space-y-2.5 sm:space-y-3">
+              <span className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-amber-300/90 sm:text-slate-400 block">
                 {brandIdentity.officialName}
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.12]">
-                BUILDING SYSTEMS.{' '}
+              <h1 className="font-display text-[26px] leading-[1.15] sm:text-5xl lg:text-[54px] font-black tracking-tight text-white sm:leading-[1.1]">
+                BUILD SYSTEMS.{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500">
-                  MANAGING RISKS.
+                  MANAGE RISKS.
                 </span>{' '}
-                DRIVING GROWTH.
+                IMPROVE PERFORMANCE. DRIVE GROWTH.
               </h1>
             </div>
 
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed font-normal">
-              {brandIdentity.supportingPositioning}. We partner with business promoters, boards, and growing enterprises to institutionalize governance, eliminate person-dependency, and engineer scalable operations.
+            <p className="text-sm sm:text-lg text-slate-300 max-w-2xl leading-relaxed font-normal">
+              {brandIdentity.supportingPositioning}. Across 18 specialised service divisions, we partner with entrepreneurs, MSMEs, startups, and institutions to build resilient systems and scalable execution.
             </p>
 
             {/* Action CTAs */}
-            <div className="flex flex-wrap items-center gap-3 pt-2">
-              <Button to="/audit" variant="gold" size="lg" icon={Sparkles} className="shadow-xl">
+            <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-3 pt-1 sm:pt-2">
+              <Button to="/audit" variant="gold" size="lg" icon={Sparkles} className="shadow-xl w-full sm:w-auto">
                 ★ Free Health Check-Up Form
               </Button>
-              <Button to="/contact" variant="outlineGoldDark" size="lg">
+              <Button to="/contact" variant="outlineGoldDark" size="lg" className="w-full sm:w-auto">
                 Schedule Consultation
               </Button>
-              <Button to="/services" variant="ghostDark" size="lg">
-                Explore Divisions &rarr;
+              <Button to="/services" variant="ghostDark" size="lg" className="w-full sm:w-auto">
+                Explore 18 Divisions &rarr;
               </Button>
             </div>
 

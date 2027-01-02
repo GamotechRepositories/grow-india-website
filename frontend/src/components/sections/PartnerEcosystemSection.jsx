@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Code2, Share2, CheckCircle2, ArrowRight, Handshake, Shield, Layers, GraduationCap, Sparkles } from 'lucide-react';
+import { Code2, Share2, CheckCircle2, ArrowRight, Handshake, Layers, GraduationCap, Sparkles } from 'lucide-react';
 import SectionTitle from '../ui/SectionTitle';
 import Button from '../ui/Button';
-import { strategicPartnersOverview, verifiedPartners, strategicDeliveryPrinciples } from '../../data/partners';
+import { verifiedPartners, strategicDeliveryPrinciples } from '../../data/partners';
 import { engagementModels, trainingAndCapacityData } from '../../data/engagementModels';
 import techTransformImg from '../../assets/images/business_transformation.jpg';
 
@@ -190,10 +190,10 @@ export default function PartnerEcosystemSection() {
           </div>
         )}
 
-        {/* Tab 2: Engagement Models (XVI) */}
+        {/* Tab 2: Engagement Models */}
         {activeTab === 'models' && (
           <div className="space-y-6 transition-all duration-300">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {engagementModels.map((model) => (
                 <div
                   key={model.number}

@@ -72,7 +72,7 @@ export default function ReelsPage() {
             </div>
             <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-xl border border-slate-200 shadow-xs">
               <Layers className="w-4 h-4 text-emerald-600" />
-              <span>7 Core Practice Divisions</span>
+              <span>18 Specialised Divisions</span>
             </div>
             <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-xl border border-slate-200 shadow-xs">
               <CheckCircle2 className="w-4 h-4 text-sky-600" />
